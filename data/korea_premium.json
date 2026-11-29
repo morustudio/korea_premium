@@ -9017,5 +9017,34 @@
       "note_pct": "premium_pct = (domestic_krw / (global_usd*usdkrw) - 1) * 100",
       "note_krw": "premium_krw = domestic_krw - (global_usd*usdkrw)"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "premiums": {
+      "bithumb": {
+        "krw": 1769630,
+        "pct": 2.249
+      },
+      "upbit": {
+        "krw": 1713630,
+        "pct": 2.1778
+      },
+      "coinone": {
+        "krw": 1723630,
+        "pct": 2.1905
+      },
+      "korbit": {
+        "krw": 1720630,
+        "pct": 2.1867
+      }
+    },
+    "meta": {
+      "usdkrw": 1335.523444,
+      "global_btc_usd": 58918.0,
+      "global_btc_krw": 78686370.273592,
+      "global_source": "coingecko",
+      "note_pct": "premium_pct = (domestic_krw / (global_usd*usdkrw) - 1) * 100",
+      "note_krw": "premium_krw = domestic_krw - (global_usd*usdkrw)"
+    }
   }
 ]
