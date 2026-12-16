@@ -9457,26 +9457,26 @@
     "date": "2026-12-16",
     "premiums": {
       "bithumb": {
-        "krw": 1483923,
-        "pct": 2.4939
+        "krw": 1403812,
+        "pct": 2.3935
       },
       "upbit": {
-        "krw": 1505923,
-        "pct": 2.5309
+        "krw": 1386812,
+        "pct": 2.3645
       },
       "coinone": {
-        "krw": 1477923,
-        "pct": 2.4838
+        "krw": 1387812,
+        "pct": 2.3662
       },
       "korbit": {
-        "krw": 1475923,
-        "pct": 2.4805
+        "krw": 1383812,
+        "pct": 2.3594
       }
     },
     "meta": {
-      "usdkrw": 1324.770718,
-      "global_btc_usd": 44915.0,
-      "global_btc_krw": 59502076.79897,
+      "usdkrw": 1340.713379,
+      "global_btc_usd": 43747.0,
+      "global_btc_krw": 58652188.191113,
       "global_source": "coingecko",
       "note_pct": "premium_pct = (domestic_krw / (global_usd*usdkrw) - 1) * 100",
       "note_krw": "premium_krw = domestic_krw - (global_usd*usdkrw)"
